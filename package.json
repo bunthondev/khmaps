@@ -1,0 +1,56 @@
+{
+  "name": "khmaps",
+  "version": "1.0.0",
+  "description": "A beautiful, customizable React map component built on top of Leaflet with Google Maps-style controls",
+  "main": "dist/index.js",
+  "module": "dist/index.esm.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "rollup -c",
+    "dev": "rollup -c -w",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "react",
+    "leaflet",
+    "map",
+    "react-leaflet",
+    "maps",
+    "geolocation",
+    "ui",
+    "components"
+  ],
+  "author": "bunthondev",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": "^18.0.0 || ^19.0.0",
+    "react-dom": "^18.0.0 || ^19.0.0",
+    "leaflet": "^1.9.0",
+    "react-leaflet": "^4.0.0 || ^5.0.0"
+  },
+  "devDependencies": {
+    "@rollup/plugin-commonjs": "^28.0.2",
+    "@rollup/plugin-node-resolve": "^15.3.0",
+    "@rollup/plugin-typescript": "^12.1.2",
+    "@types/leaflet": "^1.9.0",
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "rollup": "^4.31.0",
+    "rollup-plugin-peer-deps-external": "^2.2.4",
+    "rollup-plugin-postcss": "^4.0.2",
+    "tslib": "^2.8.1",
+    "typescript": "^5.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bunthondev/khmaps"
+  },
+  "bugs": {
+    "url": "https://github.com/bunthondev/khmaps/issues"
+  },
+  "homepage": "https://github.com/bunthondev/khmaps#readme"
+}
