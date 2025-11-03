@@ -1,3 +1,4 @@
+import React from 'react';
 import { Marker, Circle } from 'react-leaflet';
 import L from 'leaflet';
 import type { Coordinates } from '../types';

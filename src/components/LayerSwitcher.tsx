@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
 import { MapLayer } from '../constants/mapLayers';
 
 type MapLayerType = keyof typeof MapLayer;

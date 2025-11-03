@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import React, { useState } from 'react';
 import { useMap } from 'react-leaflet';
 import type { Coordinates } from '../types';
 
